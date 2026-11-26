@@ -1,0 +1,25 @@
+{
+  "name": "silvia-braga-modas",
+  "version": "1.0.0",
+  "description": "Loja online + painel + atendente WhatsApp da Silvia Braga Modas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node scripts/setup.js",
+    "demo": "node scripts/setup.js --demo",
+    "test": "node --test tests/*.test.js",
+    "backup": "node scripts/backup.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  }
+}

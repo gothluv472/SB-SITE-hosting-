@@ -1,0 +1,18 @@
+# Publicação de DEMONSTRAÇÃO no Render (grátis). Para a loja de verdade use um plano com disco
+# persistente (o plano grátis apaga pedidos e fotos novos quando o serviço reinicia).
+services:
+  - type: web
+    name: silvia-braga-modas
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run demo
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: SENHA_DEV
+        sync: false
+      - key: SENHA_DONA
+        sync: false

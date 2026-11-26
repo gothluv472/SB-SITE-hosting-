@@ -1,0 +1,4 @@
++ Acesso criado: login "dev"  senha temporária: fKafJqugcddddM7a
++ Acesso criado: login "sr.braga"  senha temporária: Gm6BrWerJYHjnU7a
++ Dados de demonstração cadastrados (10 produtos, 3 entregas, 4 horários, 2 cupons)
+  Entregas configuradas para Herculândia e cidades vizinhas — ajuste em Painel > Entregas.
