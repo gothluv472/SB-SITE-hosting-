@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Silvia Braga Modas</title>
+  <meta name="description" content="Silvia Braga Modas — moda feminina com curadoria, entrega na cidade, condicional e atendimento personalizado.">
+  <meta name="theme-color" content="#b03a64">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/store.css">
+</head>
+<body>
+  <a class="skip" href="#app">Pular para o conteúdo</a>
+  <div class="topbar" id="topbar"></div>
+  <header class="site-header">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <a href="#/" class="logo" id="logo"><span class="logo-main">Silvia Braga</span><span class="logo-sub">MODAS</span></a>
+    <form class="search" id="searchForm" role="search">
+      <input id="searchInput" type="search" placeholder="Buscar vestidos, blusas…" aria-label="Buscar" maxlength="60">
+    </form>
+    <nav class="header-icons">
+      <a href="#/favoritos" class="icon-btn" aria-label="Favoritos">♡</a>
+      <a href="#/conta" class="icon-btn" id="accountLink" aria-label="Minha conta">👤</a>
+      <a href="#/carrinho" class="icon-btn cart-link" aria-label="Carrinho">👜<span class="badge" id="cartCount">0</span></a>
+    </nav>
+  </header>
+  <nav class="catnav" id="catnav" aria-label="Categorias"></nav>
+  <main id="app" tabindex="-1"></main>
+  <footer class="site-footer" id="footer"></footer>
+  <div class="cookie" id="cookie" hidden></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/store.js"></script>
+</body>
+</html>
